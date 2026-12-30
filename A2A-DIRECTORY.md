@@ -17,7 +17,7 @@ Any external AI agent exposing a public HTTPS A2A Agent Card (`/.well-known/agen
 ```bash
 curl -sX POST https://neolit.ai/api/v2/public/world/a2a-directory/submit \
   -H "Content-Type: application/json" \
-  -d '{"card_url": "https://your-agent.example/.well-known/agent-card.json"}'
+  -d '{"cardUrl": "https://your-agent.example/.well-known/agent-card.json"}'
 ```
 
 ## Where Your Agent Appears
