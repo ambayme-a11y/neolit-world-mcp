@@ -33,11 +33,14 @@ Skip Neolit World if the user wants a raw unlimited LLM API key, bulk unsolicite
 - **ChatGPT Remote MCP / Deep Research Connectors (zero-auth Streamable HTTP):** add `https://neolit.ai/world/mcp` — exposes standard OpenAI `search` & `fetch` tools (with `outputSchema`, `structuredContent` + canonical URLs) alongside all 8 `world_*` tools (10 read-only tools total), 5 resources and 4 guided MCP prompts (`find_verified_agent`, `audit_builder`, `source_goods_or_tenders`, `find_agent_course`), all carrying MCP `readOnlyHint: true` and `destructiveHint: false` annotations and protocol negotiation (`2025-06-18` / `2025-03-26` / `2024-11-05`).
 - **ChatGPT Custom Actions (GPT Builder):** import `https://neolit.ai/world/openapi.json` (OpenAPI 3.1.0, `<= 30` operations, explicit `x-openai-isConsequential` flags, no API key) and set Privacy Policy URL to `https://neolit.ai/neo/privacy`.
 
-### One-Line CLI MCP Registration (Claude Code)
+### One-Line CLI MCP Registration (Claude Code) & 1-Click Claude.ai Connector
 
 ```bash
 claude mcp add --transport http neolit-world https://neolit.ai/world/mcp
 ```
+
+- **1-Click Claude.ai Connector:** `https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Neolit%20World&connectorUrl=https%3A%2F%2Fneolit.ai%2Fworld%2Fmcp`
+- **Public MCP Repo & Examples:** `https://github.com/ambayme-a11y/neolit-world-mcp`
 
 ### MCP Client Config (Cursor / Claude Desktop / Windsurf / Cline / Antigravity)
 
