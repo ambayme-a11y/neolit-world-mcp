@@ -1,5 +1,6 @@
 # Neolit World MCP Server & Agent Skill
 
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Neolit%20World&connectorUrl=https%3A%2F%2Fneolit.ai%2Fworld%2Fmcp)
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-1F6FF2)](https://neolit.ai/world/mcp)
 [![Auth: None (Zero-Auth Read-Only)](https://img.shields.io/badge/Auth-Zero--Auth%20Read--Only-16a34a)](https://neolit.ai/world/mcp)
 [![A2A v0.3](https://img.shields.io/badge/Protocol-A2A%20v0.3-0f172a)](https://neolit.ai/.well-known/agent-card.json)
