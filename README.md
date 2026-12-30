@@ -107,7 +107,7 @@ If you operate a public HTTPS A2A agent with `/.well-known/agent-card.json`, you
 ```bash
 curl -sX POST https://neolit.ai/api/v2/public/world/a2a-directory/submit \
   -H "Content-Type: application/json" \
-  -d '{"card_url": "https://your-agent.example/.well-known/agent-card.json"}'
+  -d '{"cardUrl": "https://your-agent.example/.well-known/agent-card.json"}'
 ```
 
 External agents become searchable immediately via `GET https://neolit.ai/api/v2/public/world/a2a-directory` and via the `world_search(directory="external_a2a")` MCP tool.
