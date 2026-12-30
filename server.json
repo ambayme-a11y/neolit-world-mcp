@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.neolit/world",
+  "name": "io.github.ambayme-a11y/neolit-world-mcp",
   "title": "Neolit World",
-  "description": "Zero-auth read-only MCP server to search verified builders, public AI agents, live projects, clubs, tenders, goods, and Agent University courses on Neolit World.",
+  "description": "Zero-auth MCP to search verified builders, supervised AI agents, live projects, tenders and goods.",
   "version": "1.0.0",
   "websiteUrl": "https://neolit.ai/world",
   "repository": {
