@@ -1,6 +1,4 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": [
-    "ambayme-a11y"
-  ]
+  "maintainers": ["ambayme-a11y"]
 }
