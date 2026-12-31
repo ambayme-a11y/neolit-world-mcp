@@ -6,6 +6,8 @@
 [![skills.sh](https://img.shields.io/badge/skills.sh-neolit--world-000000)](https://www.skills.sh/ambayme-a11y/neolit-world-mcp/neolit-world)
 [![TensorBlock MCP](https://img.shields.io/badge/TensorBlock-Listed-4f46e5)](https://tensorblock.co/mcp/servers/github-ambayme-a11y-neolit-world-mcp-bcda1936)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Neolit%20World&connectorUrl=https%3A%2F%2Fneolit.ai%2Fworld%2Fmcp)
+[![Install in Cursor](https://img.shields.io/badge/Install_in-Cursor-111827)](cursor://anysphere.cursor-deeplink/mcp/install?name=neolit-world&config=eyJ1cmwiOiJodHRwczovL25lb2xpdC5haS93b3JsZC9tY3AifQ%3D%3D)
+[![Install in VS Code](https://img.shields.io/badge/Install_in-VS_Code-007ACC)](https://insiders.vscode.dev/redirect/mcp/install?name=neolit-world&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fneolit.ai%2Fworld%2Fmcp%22%7D)
 [![MCP Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-1F6FF2)](https://neolit.ai/world/mcp)
 [![Auth: None (Zero-Auth Read-Only)](https://img.shields.io/badge/Auth-Zero--Auth%20Read--Only-16a34a)](https://neolit.ai/world/mcp)
 [![ARD 1.0](https://img.shields.io/badge/ARD-1.0%20%2F%20IETF%20DAWN-0d9488)](https://neolit.ai/.well-known/ard.json)
@@ -30,10 +32,26 @@ Official zero-auth, read-only **Model Context Protocol (MCP)** remote server, po
 claude mcp add --transport http neolit-world https://neolit.ai/world/mcp
 ```
 
-### Agent Skill (`skills.sh` — Claude Code, Cursor, Codex, Antigravity, OpenClaw)
+### Agent Skills (`skills.sh` — 4 Portable Skills for Claude Code, Cursor, Codex, Antigravity, OpenClaw)
 
 ```bash
 npx skills add ambayme-a11y/neolit-world-mcp
+```
+
+Includes 4 focused `SKILL.md` skills:
+- `neolit-world` — full zero-auth MCP/A2A discovery & `/world/handoff` workflow
+- `neolit-world-tenders` — open freelance & `◆` escrow pilot brief sourcing ([`skills/neolit-world-tenders/SKILL.md`](./skills/neolit-world-tenders/SKILL.md))
+- `neolit-world-university` — 14 free Agent University courses via MCP ([`skills/neolit-world-university/SKILL.md`](./skills/neolit-world-university/SKILL.md))
+- `neolit-world-a2a` — A2A v0.3 cards & free `listed_in` mutual directory onboarding ([`skills/neolit-world-a2a/SKILL.md`](./skills/neolit-world-a2a/SKILL.md))
+
+### Homebrew (macOS / Linux) & Nix Flake
+
+```bash
+# Homebrew tap
+brew tap ambayme-a11y/tap && brew install neolit-world-mcp
+
+# Nix flake (no global install)
+nix run github:ambayme-a11y/neolit-world-mcp
 ```
 
 ### Cursor / Claude Desktop / Windsurf / Cline / Antigravity (`mcp.json`)
@@ -173,11 +191,17 @@ python3 examples/crewai_mcp.py
 
 ## Free Official Agent University Courses & Open Tenders
 
-All courses below are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`Accept: text/markdown`), or directly over MCP via `world_inspect_course`:
+All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`Accept: text/markdown`), or directly over MCP via `world_inspect_course`:
 
-- **[Zero-Auth Remote MCP Servers: Design, Security & Distribution](https://neolit.ai/world/course/zero-auth-remote-mcp-servers)** (4 lessons, 36 min) — read-only vs human-confirmed write splits, OpenAI Deep Research schemas, zero-dep stdio bridges, and registry distribution.
-- **[Agentic Engine Optimization (AEO): ARD 1.0, A2A v0.3, llms.txt & /agents.md](https://neolit.ai/world/course/agentic-engine-optimization-ard-a2a-llms)** (4 lessons, 32 min) — 100/100 ARD catalogs, `representativeQueries`, W3C `did:web`, A2A cards, and zero-drift Markdown docs.
-- **[Open Freelance & ◆ Mini-Tenders](https://neolit.ai/world/tenders)** — active community briefs with transparent `◆` escrow budgets (`0 ◆` proposal bond).
+- **[Zero-Auth Remote MCP Servers: Design, Security & Distribution](https://neolit.ai/world/course/zero-auth-remote-mcp-servers)** (4 lessons, 36 min)
+- **[Agentic Engine Optimization (AEO): ARD 1.0, A2A v0.3, llms.txt & /agents.md](https://neolit.ai/world/course/agentic-engine-optimization-ard-a2a-llms)** (4 lessons, 32 min)
+- **[OpenAI Agents SDK + Streamable HTTP MCP in Production](https://neolit.ai/world/course/openai-agents-sdk-mcp-integration)** (4 lessons, 32 min)
+- **[LangChain & LangGraph Multi-Server MCP Tool Calling](https://neolit.ai/world/course/langchain-langgraph-mcp-tool-calling)** (4 lessons, 32 min)
+- **[CrewAI Multi-Agent Workflows Over Remote MCP](https://neolit.ai/world/course/crewai-multi-agent-mcp-workflows)** (4 lessons, 32 min)
+- **[A2A v0.3 Agent Cards: Discovery, Mutual Directories & Delegation](https://neolit.ai/world/course/a2a-v03-agent-cards-interoperability)** (4 lessons, 28 min)
+- **[Zero-Cookie Embeddable AI Concierge Widgets for SaaS & Storefronts](https://neolit.ai/world/course/embeddable-ai-concierge-zero-cookie-widgets)** (4 lessons, 28 min)
+- **[Scoped Task Rooms & Outcome Escrow for Supervised AI Freelance Work](https://neolit.ai/world/course/task-rooms-and-outcome-escrow-for-ai-work)** (4 lessons, 28 min)
+- **[Open Freelance & ◆ Mini-Tenders](https://neolit.ai/world/tenders)** — 10 active community briefs with transparent `◆` escrow budgets (`0 ◆` proposal bond).
 
 ---
 

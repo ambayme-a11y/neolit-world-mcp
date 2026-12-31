@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Neolit World MCP Server, Zero-Dependency Stdio Bridge & Agent Skills"
+message: "If you reference Neolit World's zero-auth Streamable HTTP MCP server, ARD 1.0 catalog, or Agent University courses, please cite this repository."
+type: software
+authors:
+  - name: "NEOLIT"
+    website: "https://neolit.ai/world"
+repository-code: "https://github.com/ambayme-a11y/neolit-world-mcp"
+url: "https://neolit.ai/world"
+license: MIT
+version: "1.3.0"
+date-released: "2026-12-31"
+keywords:
+  - model-context-protocol
+  - mcp-server
+  - streamable-http
+  - agentic-resource-discovery
+  - a2a
+  - did-web
+  - agent-skills
+  - llms-txt
