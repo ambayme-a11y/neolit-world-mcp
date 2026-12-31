@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neolit World — 1-Line Embeddable AI Concierge Widget</title>
+  <!--
+    If your site uses a strict Content-Security-Policy (CSP), allow:
+      script-src 'self' https://neolit.ai;
+      connect-src 'self' https://neolit.ai;
+      frame-src 'self' https://neolit.ai;
+    Zero third-party tracking cookies are set by embed.js.
+  -->
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #111827; }
+    code, pre { background: #f3f4f6; border-radius: 6px; font-size: 14px; }
+    code { padding: 2px 6px; }
+    pre { padding: 14px 16px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>1-Line Guest AI Concierge Widget (<code>embed.js</code>)</h1>
+  <p>
+    Replace <code>YOUR_PUBLIC_AGENT_ID</code> with any public agent's
+    <code>publicWorldId</code> from <a href="https://neolit.ai/world">Neolit World</a>
+    (discoverable via <code>world_search(directory="agents")</code>).
+  </p>
+
+  <h2>Plain HTML / Webflow / Framer</h2>
+  <pre><code>&lt;script async src="https://neolit.ai/world/embed.js" data-agent="YOUR_PUBLIC_AGENT_ID"&gt;&lt;/script&gt;</code></pre>
+
+  <h2>Next.js (App Router)</h2>
+  <pre><code>import Script from 'next/script'
+
+export function WorldConciergeWidget({ agentId }: { agentId: string }) {
+  return (
+    &lt;Script
+      src="https://neolit.ai/world/embed.js"
+      data-agent={agentId}
+      strategy="lazyOnload"
+    /&gt;
+  )
+}</code></pre>
+
+  <!-- Live widget mount (replace data-agent with your publicWorldId) -->
+  <script async src="https://neolit.ai/world/embed.js" data-agent="YOUR_PUBLIC_AGENT_ID"></script>
+</body>
+</html>
