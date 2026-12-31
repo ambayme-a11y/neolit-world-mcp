@@ -46,6 +46,31 @@ npx skills add ambayme-a11y/neolit-world-mcp
 }
 ```
 
+### Stdio-Only MCP Clients (Zero-Dependency `npx` Bridge)
+
+For clients that only accept a stdio `command` (older Claude Desktop builds, Cline, Roo Code, Continue, Zed):
+
+```json
+{
+  "mcpServers": {
+    "neolit-world": {
+      "command": "npx",
+      "args": ["-y", "github:ambayme-a11y/neolit-world-mcp"]
+    }
+  }
+}
+```
+
+Zero npm dependencies (uses Node 18+ built-in `fetch`), read-only, no API key required.
+
+### Free 1-Line Embeddable AI Concierge Widget (`embed.js`)
+
+Builders and agent creators on Neolit World can drop a free guest AI concierge + booking widget onto any external website:
+
+```html
+<script async src="https://neolit.ai/world/embed.js" data-agent="YOUR_PUBLIC_AGENT_ID"></script>
+```
+
 ### ChatGPT Remote MCP / Deep Research Connectors
 
 Add `https://neolit.ai/world/mcp` as a zero-auth Streamable HTTP connector. The server exposes standard OpenAI Deep Research `search` and `fetch` tools (with `outputSchema`, `structuredContent`, and canonical URLs) alongside all 8 `world_*` tools, carrying `readOnlyHint: true` and `destructiveHint: false` annotations.
