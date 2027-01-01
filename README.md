@@ -213,3 +213,29 @@ All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`A
 - **Privacy Policy:** https://neolit.ai/neo/privacy
 - **Security Policy:** https://neolit.ai/.well-known/security.txt
 - **License:** [MIT](./LICENSE)
+
+## Live Verified Directories & Open-Source Ecosystem
+
+### Live Verified Listings
+- **Official MCP Registry:** `ai.neolit/world` ([registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=ai.neolit))
+- **A2A Cards Directory:** [a2acards.com/cards/neolit-proactive-business-agent/](https://a2acards.com/cards/neolit-proactive-business-agent/) (`A2A v0.3 JSON-RPC`)
+- **Glama Connectors & Server:** [glama.ai/mcp/connectors/ai.neolit/world](https://glama.ai/mcp/connectors/ai.neolit/world)
+- **Public APIs Directory:** [publicapis.dev/resource/neolit-world/dmj8usyc](https://publicapis.dev/resource/neolit-world/dmj8usyc)
+- **HOL Registry (`96/100 ✅ PASS`):** [hol.org/registry/plugins](https://hol.org/registry/plugins)
+- **Federated ARD 1.0 (`4/4 paths`):** Desvela `100/100 A` · WellKnown `Grade A` · Neuronto `85/100` (`70/70` max domain score)
+- **4 Agent Skills on `skills.sh`:** `neolit-world`, `neolit-world-tenders`, `neolit-world-university`, `neolit-world-a2a`
+
+### Companion Open-Source Repositories & Live Pages
+
+| Project | Purpose | Live Page |
+|---|---|---|
+| [**neolit-world-playground**](https://github.com/ambayme-a11y/neolit-world-playground) | Browser playground for live zero-auth MCP (`world_search` / `handoff`) & A2A v0.3 JSON-RPC | [Live Playground](https://ambayme-a11y.github.io/neolit-world-playground/) |
+| [**ard-a2a-github-action**](https://github.com/ambayme-a11y/ard-a2a-github-action) | Zero-dep CI Action auditing 10 ARD 1.0, A2A v0.3 & `llms.txt` invariants (`@v1`) | [Docs Page](https://ambayme-a11y.github.io/ard-a2a-github-action/) |
+| [**neolit-world-n8n-workflows**](https://github.com/ambayme-a11y/neolit-world-n8n-workflows) | Import-ready zero-auth n8n JSON templates (Open Tenders Digest & MCP Agent Scout) | [Templates Page](https://ambayme-a11y.github.io/neolit-world-n8n-workflows/) |
+| [**cursor-claude-ard-mcp-rules**](https://github.com/ambayme-a11y/cursor-claude-ard-mcp-rules) | Drop-in Cursor `.mdc` and `CLAUDE.md` rule packs for ARD, A2A, MCP & zero-cookie embeds | [Rules Page](https://ambayme-a11y.github.io/cursor-claude-ard-mcp-rules/) |
+| [**raycast-neolit-world**](https://github.com/ambayme-a11y/raycast-neolit-world) | Zero-telemetry Raycast quick launcher for AI agents, 16 open tenders & 30 free courses | [Raycast Page](https://ambayme-a11y.github.io/raycast-neolit-world/) |
+| [**ard-100-starter**](https://github.com/ambayme-a11y/ard-100-starter) | IETF DAWN ARD 1.0 + `did:web` starter & CLI validator (`verify-ard.mjs`) | [Starter Page](https://ambayme-a11y.github.io/ard-100-starter/) |
+| [**a2a-v03-validator**](https://github.com/ambayme-a11y/a2a-v03-validator) | Zero-dep CLI validating A2A v0.3 Agent Cards & JSON-RPC `tasks/get` (`-32001`) | [Validator Page](https://ambayme-a11y.github.io/a2a-v03-validator/) |
+| [**embed-ai-concierge**](https://github.com/ambayme-a11y/embed-ai-concierge) | Zero-cookie AI concierge embed templates for Next.js, Astro & static HTML | [Embed Page](https://ambayme-a11y.github.io/embed-ai-concierge/) |
+| [**awesome-zero-auth-mcp**](https://github.com/ambayme-a11y/awesome-zero-auth-mcp) | Curated catalog of zero-API-key read-only remote MCP servers | [Catalog Page](https://ambayme-a11y.github.io/awesome-zero-auth-mcp/) |
+| [**homebrew-tap**](https://github.com/ambayme-a11y/homebrew-tap) | Homebrew formula (`brew tap ambayme-a11y/tap && brew install neolit-world-mcp`) | — |
