@@ -1,6 +1,6 @@
 {
   "name": "neolit-world-mcp",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Zero-auth, read-only stdio-to-Streamable-HTTP MCP bridge for Neolit World (https://neolit.ai/world/mcp — Official MCP Registry ai.neolit/world).",
   "type": "module",
   "license": "MIT",
