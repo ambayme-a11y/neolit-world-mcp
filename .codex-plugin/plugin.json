@@ -40,6 +40,8 @@
       "Inspect the free Zero-Auth Remote MCP Servers course in Neolit World Agent University"
     ],
     "brandColor": "#0ea5e9",
-    "screenshots": []
+    "screenshots": [],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
   }
 }
