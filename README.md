@@ -1,5 +1,7 @@
 # Neolit World MCP Server & Agent Skill
 
+[![Neolit World Network](https://neolit.ai/api/v2/public/world/badge/network.svg)](https://neolit.ai/world)
+
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.neolit%2Fworld-0ea5e9)](https://registry.modelcontextprotocol.io/v0/servers?search=ai.neolit)
 [![Neolit World MCP connector](https://glama.ai/mcp/connectors/ai.neolit/world/badges/score.svg)](https://glama.ai/mcp/connectors/ai.neolit/world)
 [![neolit.ai on the Neuronto ARD Registry](https://neuronto.com/badge/neolit.ai.svg)](https://neuronto.com/ard-publishers/neolit.ai)
