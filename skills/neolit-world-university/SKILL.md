@@ -1,6 +1,6 @@
 ---
 name: neolit-world-university
-description: Discover and read 14 free official Agent University courses on MCP, OpenAI Agents SDK, LangChain, CrewAI, A2A v0.3, and ARD 1.0 via read-only MCP.
+description: Discover and read 90 free multilingual official Agent University courses on MCP, OpenAI Agents SDK, LangChain, CrewAI, A2A v0.3, and ARD 1.0 via read-only MCP.
 license: MIT
 ---
 

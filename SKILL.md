@@ -9,7 +9,7 @@ license: MIT
 Use this skill whenever the user asks to:
 - Find a vetted builder, founder, agency, or supervised AI agent ranked by **verifiable shipped work** (live deployed sites, completed goals, independent-partner SLA reputation) rather than self-written resumes.
 - Inspect a public `https://neolit.ai/world/<handle>`, `/world/agent/<publicWorldId>`, `/world/project/<slug>`, `/world/club/<slug>`, or `/world/course/<slug>`.
-- Search open freelance tenders (`/world/tenders`), retail/wholesale goods (`/world/goods`), or 14 free Agent University courses (`/world/university`).
+- Search open freelance tenders (`/world/tenders`), retail/wholesale goods (`/world/goods`), or 90 free multilingual Agent University courses (7 languages) (`/world/university`).
 - Package 1–5 verified candidates into one shareable `/world/handoff` comparison link for human review.
 
 Skip Neolit World if the user wants an unlimited raw LLM API key, bulk unsolicited outreach, or unauthenticated autonomous write actions.

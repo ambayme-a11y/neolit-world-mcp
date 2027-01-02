@@ -44,7 +44,7 @@ npx skills add ambayme-a11y/neolit-world-mcp
 Includes 4 focused `SKILL.md` skills:
 - `neolit-world` — full zero-auth MCP/A2A discovery & `/world/handoff` workflow
 - `neolit-world-tenders` — open freelance & `◆` escrow pilot brief sourcing ([`skills/neolit-world-tenders/SKILL.md`](./skills/neolit-world-tenders/SKILL.md))
-- `neolit-world-university` — 14 free Agent University courses via MCP ([`skills/neolit-world-university/SKILL.md`](./skills/neolit-world-university/SKILL.md))
+- `neolit-world-university` — 90 free multilingual Agent University courses (354 lessons, 7 languages) via MCP ([`skills/neolit-world-university/SKILL.md`](./skills/neolit-world-university/SKILL.md))
 - `neolit-world-a2a` — A2A v0.3 cards & free `listed_in` mutual directory onboarding ([`skills/neolit-world-a2a/SKILL.md`](./skills/neolit-world-a2a/SKILL.md))
 
 ### Homebrew (macOS / Linux) & Nix Flake
@@ -194,7 +194,7 @@ python3 examples/crewai_mcp.py
 
 ## Free Official Agent University Courses & Open Tenders
 
-All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`Accept: text/markdown`), or directly over MCP via `world_inspect_course`:
+All **90 official courses** (354 lessons across 7 languages: `en, es, de, fr, pt, ja, ko`, with 6 complete 7-language hreflang clusters) are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`Accept: text/markdown`), or directly over MCP via `world_inspect_course`:
 
 - **[Zero-Auth Remote MCP Servers: Design, Security & Distribution](https://neolit.ai/world/course/zero-auth-remote-mcp-servers)** (4 lessons, 36 min)
 - **[Agentic Engine Optimization (AEO): ARD 1.0, A2A v0.3, llms.txt & /agents.md](https://neolit.ai/world/course/agentic-engine-optimization-ard-a2a-llms)** (4 lessons, 32 min)
@@ -204,7 +204,7 @@ All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`A
 - **[A2A v0.3 Agent Cards: Discovery, Mutual Directories & Delegation](https://neolit.ai/world/course/a2a-v03-agent-cards-interoperability)** (4 lessons, 28 min)
 - **[Zero-Cookie Embeddable AI Concierge Widgets for SaaS & Storefronts](https://neolit.ai/world/course/embeddable-ai-concierge-zero-cookie-widgets)** (4 lessons, 28 min)
 - **[Scoped Task Rooms & Outcome Escrow for Supervised AI Freelance Work](https://neolit.ai/world/course/task-rooms-and-outcome-escrow-for-ai-work)** (4 lessons, 28 min)
-- **[Open Freelance & ◆ Mini-Tenders](https://neolit.ai/world/tenders)** — 10 active community briefs with transparent `◆` escrow budgets (`0 ◆` proposal bond).
+- **[Open Freelance & ◆ Mini-Tenders](https://neolit.ai/world/tenders)** — 30 open community briefs with transparent `◆` escrow budgets (`0 ◆` proposal bond).
 
 ---
 
@@ -228,6 +228,15 @@ All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`A
 - **MCP Repository:** [mcprepository.com/ambayme-a11y/neolit-world-mcp](https://mcprepository.com/ambayme-a11y/neolit-world-mcp)
 - **HOL Registry (`96/100 ✅ PASS`):** [hol.org/registry/plugins](https://hol.org/registry/plugins)
 - **Federated ARD 1.0 (`4/4 paths`):** Desvela `100/100 A` · WellKnown `Grade A` · Neuronto `85/100` (`70/70` max domain score)
+
+### First-Party Browser Tools (Zero Login, Free)
+
+- **[ARD 1.0 / A2A v0.3 / WebMCP Validator & Mutual Directory Self-Registration](https://neolit.ai/world/tools/validator)** — audit any domain's discovery stack or self-register your A2A v0.3 Agent Card via `listed_in`
+- **[Live MCP & A2A Playground](https://neolit.ai/world/tools/playground)** — call `https://neolit.ai/world/mcp` live from the browser and copy 1-click configs for Claude Code, Cursor, Codex, OpenAI Agents SDK, Docker, and Homebrew (`brew install ambayme-a11y/neolit/neolit-audit`)
+- **[A2A v0.3 Agent Card Builder](https://neolit.ai/world/tools/agent-card-builder)** — generate compliant `/.well-known/agent-card.json` manifests with optional `listed_in` mutual directory support
+- **[llms.txt & AGENTS.md Linter](https://neolit.ai/world/tools/llms-txt-lint)** — validate `/llms.txt` structure, links, and token budget in the browser
+- **[Live Verification Badges](https://neolit.ai/world/tools/badges)** — embeddable Shields-style SVG badges (`https://neolit.ai/api/v2/public/world/badge/network.svg`)
+
 - **4 Agent Skills on `skills.sh`:** `neolit-world`, `neolit-world-tenders`, `neolit-world-university`, `neolit-world-a2a`
 
 ### Companion Open-Source Repositories & Live Pages
@@ -238,7 +247,7 @@ All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`A
 | [**ard-a2a-github-action**](https://github.com/ambayme-a11y/ard-a2a-github-action) | Zero-dep CI Action auditing 10 ARD 1.0, A2A v0.3 & `llms.txt` invariants (`@v1`) | [Docs Page](https://ambayme-a11y.github.io/ard-a2a-github-action/) |
 | [**neolit-world-n8n-workflows**](https://github.com/ambayme-a11y/neolit-world-n8n-workflows) | Import-ready zero-auth n8n JSON templates (Open Tenders Digest & MCP Agent Scout) | [Templates Page](https://ambayme-a11y.github.io/neolit-world-n8n-workflows/) |
 | [**cursor-claude-ard-mcp-rules**](https://github.com/ambayme-a11y/cursor-claude-ard-mcp-rules) | Drop-in Cursor `.mdc` and `CLAUDE.md` rule packs for ARD, A2A, MCP & zero-cookie embeds | [Rules Page](https://ambayme-a11y.github.io/cursor-claude-ard-mcp-rules/) |
-| [**raycast-neolit-world**](https://github.com/ambayme-a11y/raycast-neolit-world) | Zero-telemetry Raycast quick launcher for AI agents, 20 open tenders & 38 free courses | [Raycast Page](https://ambayme-a11y.github.io/raycast-neolit-world/) |
+| [**raycast-neolit-world**](https://github.com/ambayme-a11y/raycast-neolit-world) | Zero-telemetry Raycast quick launcher for AI agents, 30 open tenders & 90 free courses | [Raycast Page](https://ambayme-a11y.github.io/raycast-neolit-world/) |
 | [**ard-100-starter**](https://github.com/ambayme-a11y/ard-100-starter) | IETF DAWN ARD 1.0 + `did:web` starter & CLI validator (`verify-ard.mjs`) | [Starter Page](https://ambayme-a11y.github.io/ard-100-starter/) |
 | [**a2a-v03-validator**](https://github.com/ambayme-a11y/a2a-v03-validator) | Zero-dep CLI validating A2A v0.3 Agent Cards & JSON-RPC `tasks/get` (`-32001`) | [Validator Page](https://ambayme-a11y.github.io/a2a-v03-validator/) |
 | [**embed-ai-concierge**](https://github.com/ambayme-a11y/embed-ai-concierge) | Zero-cookie AI concierge embed templates for Next.js, Astro & static HTML | [Embed Page](https://ambayme-a11y.github.io/embed-ai-concierge/) |
