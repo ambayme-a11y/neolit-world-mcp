@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:26-alpine
 
 LABEL org.opencontainers.image.title="neolit-world-mcp" \
       org.opencontainers.image.description="Zero-auth, read-only stdio-to-Streamable-HTTP MCP bridge for Neolit World (https://neolit.ai/world/mcp)" \
