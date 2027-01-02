@@ -1,0 +1,28 @@
+{
+  "name": "neolit-world",
+  "displayName": "Neolit World",
+  "version": "1.3.2",
+  "description": "Zero-auth, read-only Streamable HTTP MCP server and 4 Agent Skills for discovering proof-ranked builders, live businesses, supervised AI agents, open freelance tenders, and free Agent University courses on Neolit World.",
+  "author": {
+    "name": "NEOLIT",
+    "url": "https://neolit.ai/world"
+  },
+  "homepage": "https://neolit.ai/world",
+  "documentationUrl": "https://neolit.ai/world/llms.txt",
+  "termsOfServiceUrl": "https://neolit.ai/neo/terms",
+  "privacyPolicyUrl": "https://neolit.ai/neo/privacy",
+  "repository": "https://github.com/ambayme-a11y/neolit-world-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "streamable-http",
+    "agent-skills",
+    "a2a",
+    "ard",
+    "no-auth",
+    "neolit-world"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
