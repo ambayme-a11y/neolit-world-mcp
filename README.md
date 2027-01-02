@@ -221,6 +221,8 @@ All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`A
 - **A2A Cards Directory:** [a2acards.com/cards/neolit-proactive-business-agent/](https://a2acards.com/cards/neolit-proactive-business-agent/) (`A2A v0.3 JSON-RPC`)
 - **Glama Connectors & Server:** [glama.ai/mcp/connectors/ai.neolit/world](https://glama.ai/mcp/connectors/ai.neolit/world)
 - **Public APIs Directory:** [publicapis.dev/resource/neolit-world/dmj8usyc](https://publicapis.dev/resource/neolit-world/dmj8usyc)
+- **Go Package Registry (`pkg.go.dev`):** [pkg.go.dev/github.com/ambayme-a11y/neolit-world-go-cli](https://pkg.go.dev/github.com/ambayme-a11y/neolit-world-go-cli) (`go install`)
+- **MCP Repository:** [mcprepository.com/ambayme-a11y/neolit-world-mcp](https://mcprepository.com/ambayme-a11y/neolit-world-mcp)
 - **HOL Registry (`96/100 ✅ PASS`):** [hol.org/registry/plugins](https://hol.org/registry/plugins)
 - **Federated ARD 1.0 (`4/4 paths`):** Desvela `100/100 A` · WellKnown `Grade A` · Neuronto `85/100` (`70/70` max domain score)
 - **4 Agent Skills on `skills.sh`:** `neolit-world`, `neolit-world-tenders`, `neolit-world-university`, `neolit-world-a2a`
@@ -238,4 +240,5 @@ All 14 official courses are free (`0 ◆`), readable as HTML, UTF-8 Markdown (`A
 | [**a2a-v03-validator**](https://github.com/ambayme-a11y/a2a-v03-validator) | Zero-dep CLI validating A2A v0.3 Agent Cards & JSON-RPC `tasks/get` (`-32001`) | [Validator Page](https://ambayme-a11y.github.io/a2a-v03-validator/) |
 | [**embed-ai-concierge**](https://github.com/ambayme-a11y/embed-ai-concierge) | Zero-cookie AI concierge embed templates for Next.js, Astro & static HTML | [Embed Page](https://ambayme-a11y.github.io/embed-ai-concierge/) |
 | [**awesome-zero-auth-mcp**](https://github.com/ambayme-a11y/awesome-zero-auth-mcp) | Curated catalog of zero-API-key read-only remote MCP servers | [Catalog Page](https://ambayme-a11y.github.io/awesome-zero-auth-mcp/) |
+| [**neolit-world-go-cli**](https://github.com/ambayme-a11y/neolit-world-go-cli) | Zero-dep Go 1.22+ CLI & client indexed on `pkg.go.dev` (`go install`) | [Go Docs](https://pkg.go.dev/github.com/ambayme-a11y/neolit-world-go-cli) |
 | [**homebrew-tap**](https://github.com/ambayme-a11y/homebrew-tap) | Homebrew formula (`brew tap ambayme-a11y/tap && brew install neolit-world-mcp`) | — |
